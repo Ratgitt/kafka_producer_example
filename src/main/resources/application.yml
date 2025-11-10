@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: kafka-example
+  kafka:
+    bootstrap-servers:
+      - "localhost:29092"
+#    producer:
+#      bootstrap-servers:
+#        - "localhost:29092"
+#    consumer:
+#      auto-offset-reset: earliest
+#      bootstrap-servers:
+#        - "localhost:29092"
+#      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+#      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
